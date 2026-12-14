@@ -1,10 +1,9 @@
 function isSameType(value1, value2) {
   //your js code here
-	if (value1 === value2 ){
-	return true;
-	} else{
-	return false;
-	}
+	    if (Number.isNaN(value1) || Number.isNaN(value2)) {
+        return Number.isNaN(value1) && Number.isNaN(value2);
+    }
+
 }
 
 // do not change the code below.
